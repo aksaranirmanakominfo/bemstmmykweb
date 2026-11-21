@@ -1,0 +1,553 @@
+
+/* =================================
+   1. PENGATURAN DASAR
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #FFF7E9;
+    color: #392015;
+    line-height: 1.7;
+}
+
+:root {
+    --orange-dark: #743616;
+    --orange-main: #9C431B;
+    --orange-light: #C56624;
+    --yellow: #F4C928;
+    --cream: #FFF7E9;
+    --white: #FFFFFF;
+}
+
+
+/* =================================
+   2. HEADER DAN NAVIGASI
+================================= */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 18px 5%;
+    transition: background 0.3s ease;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    background: rgba(255,255,255,0.92);
+    border-radius: 12px;
+    padding: 5px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--yellow);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   3. HERO / HALAMAN UTAMA
+================================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 130px 20px 90px;
+
+    background-image: url("Assets/foto-bem.jpg.jpg");
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+
+    background-color: var(--orange-dark);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(76, 29, 12, 0.84),
+        rgba(116, 54, 22, 0.78),
+        rgba(45, 22, 12, 0.82)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 950px;
+    color: var(--white);
+}
+
+.hero-label {
+    display: inline-block;
+    color: var(--yellow);
+    border: 1px solid rgba(244,201,40,0.7);
+    padding: 7px 20px;
+    border-radius: 50px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 65px);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--yellow);
+    margin-top: 12px;
+}
+
+.hero-description {
+    font-size: 15px;
+    margin-top: 24px;
+    color: #FFF1DF;
+    letter-spacing: 0.5px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 13px 35px;
+    border-radius: 50px;
+    background: var(--yellow);
+    color: var(--orange-dark);
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--white);
+    transform: translateY(-4px);
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 25px;
+    color: rgba(255,255,255,0.8);
+    font-size: 10px;
+    letter-spacing: 3px;
+    z-index: 2;
+}
+
+
+/* =================================
+   4. PENGATURAN SECTION
+================================= */
+
+.section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: var(--orange-light);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--orange-dark);
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #80695B;
+}
+
+
+/* =================================
+   5. TENTANG KAMI
+================================= */
+
+.about {
+    background: var(--cream);
+    max-width: 100%;
+}
+
+.about-text {
+    max-width: 950px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    color: #665044;
+    font-size: 15px;
+}
+
+
+/* =================================
+   6. KEMENTERIAN
+================================= */
+
+.ministries {
+    background: #F4E9D8;
+}
+
+.ministry-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.ministry-card {
+    background: var(--white);
+    padding: 30px 25px;
+    border-radius: 14px;
+    border-bottom: 4px solid var(--orange-light);
+    transition: 0.3s;
+}
+
+.ministry-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(80, 40, 15, 0.12);
+}
+
+.ministry-card span {
+    color: var(--orange-light);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.ministry-card h3 {
+    color: var(--orange-dark);
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+
+/* =================================
+   7. PROGRAM KERJA DAN GALERI
+================================= */
+
+.programs {
+    background: var(--cream);
+}
+
+.gallery {
+    background: #F4E9D8;
+}
+
+.coming-soon {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    background: white;
+    padding: 45px 20px;
+    border-radius: 15px;
+    border: 1px solid #E8D8C7;
+}
+
+.coming-soon h3 {
+    color: var(--orange-main);
+    margin-bottom: 8px;
+}
+
+.coming-soon p {
+    color: #80695B;
+    font-size: 14px;
+}
+
+
+/* =================================
+   8. KONTAK
+================================= */
+
+.contact {
+    text-align: center;
+    background: var(--orange-dark);
+    color: white;
+}
+
+.contact .section-heading h2 {
+    color: white;
+}
+
+.contact .section-heading > p:last-child {
+    color: #F5DDCA;
+}
+
+.contact .section-label {
+    color: var(--yellow);
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 13px 30px;
+    background: var(--yellow);
+    color: var(--orange-dark);
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background: white;
+}
+
+
+/* =================================
+   9. FOOTER
+================================= */
+
+.footer {
+    padding: 25px 15px;
+    text-align: center;
+    background: #35190E;
+    color: #EBD5C4;
+    font-size: 12px;
+}
+
+
+/* =================================
+   10. TAMPILAN HP / RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 5%;
+        width: 90%;
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        background: var(--orange-dark);
+        border-radius: 12px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .ministry-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .hero {
+        min-height: 90vh;
+        background-position: center center;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+
+    .ministry-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ministry-card {
+        padding: 23px;
+    }
+}
+
+
+/* TENTANG KAMI */
+
+.about-section {
+    padding: 100px 1%;
+    background: #FFF4E8;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-container {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 55px 65px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+    background: rgba(255,255,255,0.5);
+    border: 1px solid #EBD4BC;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+.cabinet-container {
+    margin-top: 35px;
+    background: #FCE9D5;
+}
+
+.section-label {
+    color: #A94312;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-text h2,
+.cabinet-text h2 {
+    font-size: clamp(32px, 5vw, 55px);
+    color: #29150D;
+    margin-top: 15px;
+}
+
+.about-text h2 span,
+.cabinet-text h2 span {
+    color: #C45117;
+}
+
+.about-text h3 {
+    color: #71330F;
+    font-size: 21px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.title-line {
+    width: 60px;
+    height: 5px;
+    background: #F4B51C;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.about-text p,
+.cabinet-text p {
+    color: #44352D;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.about-visual {
+    min-height: 300px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #FFE7C7, #F8D5AA);
+    border-radius: 24px;
+}
+
+.about-visual img {
+    width: 100%;
+    max-width: 280px;
+    height: 260px;
+    object-fit: contain;
+}
+
+.cabinet-visual {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+
+.cabinet-visual h3 {
+    color: #A94312;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.cabinet-visual p {
+    color: #71330F;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .about-section {
+        padding: 65px 5%;
+    }
+
+    .about-visual img {
+        height: 220px;
+    }
+}
