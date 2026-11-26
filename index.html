@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -9,6 +8,11 @@
 
     <meta name="description" content="Website resmi Badan Eksekutif Mahasiswa Sekolah Tinggi Multi Media Yogyakarta, Kabinet Aksara Nirmana.">
 
+    <!-- Font Organisasi Tegas & Bersih -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,29 +21,35 @@
     <header class="header" id="header">
         <nav class="navbar">
 
-            <div class="logo-container">
-                <img src="Assets/logo-bem.png.png" alt="Logo BEM" class="logo">
-                <img src="Assets/logo-kabinet.png.png" alt="Logo Kabinet" class="logo">
-            </div>
+            <a href="#beranda" class="logo-container" aria-label="Beranda BEM STMM YK">
+                <div class="logo-badge">
+                    <img src="Assets/logo-bem.png.png" alt="Logo BEM STMM YK" class="logo">
+                </div>
+                <div class="logo-badge">
+                    <img src="Assets/logo-kabinet.png.png" alt="Logo Kabinet Aksara Nirmana" class="logo">
+                </div>
+            </a>
 
             <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
                 ☰
             </button>
 
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#tentang">Tentang BEM STMM YK</a></li>
-                <li><a href="#kementerian">Kementerian</a></li>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang-bem">Tentang BEM STMM YK</a></li>
+                <li><a href="#kabinet">Kabinet Aksara Nirmana</a></li>
+                <li><a href="#kementerian">Kementerian BEM STMM YK</a></li>
                 <li><a href="#program">Program Kerja</a></li>
                 <li><a href="#galeri">Galeri BEM STMM YK</a></li>
-                <li><a href="#kontak">Kontak BEM STMM YK</a></li>
+                <li><a href="#kontak" class="nav-cta">Kontak BEM STMM YK</a></li>
             </ul>
 
         </nav>
     </header>
 
 
-    <!-- HALAMAN UTAMA / HERO -->
     <main>
+        <!-- 1. BERANDA / HERO -->
         <section class="hero" id="beranda">
 
             <div class="hero-overlay"></div>
@@ -54,13 +64,18 @@
                 </h1>
 
                 <p class="hero-description">
-                    Badan Eksekutif Mahasiswa
-                    Sekolah Tinggi Multi Media Yogyakarta
+                    Badan Eksekutif Mahasiswa Sekolah Tinggi Multi Media Yogyakarta
                 </p>
 
-                <a href="#tentang" class="hero-button">
-                    Kenali BEM STMM YK
-                </a>
+                <p class="hero-slogan">
+                    “Bergerak Nyata, Membangun Bersama”
+                </p>
+
+                <div class="hero-action">
+                    <a href="#tentang-bem" class="hero-button">
+                        Kenali BEM STMM YK
+                    </a>
+                </div>
 
             </div>
 
@@ -68,161 +83,350 @@
                 SCROLL UNTUK MENJELAJAHI
             </div>
 
-    </section>
+        </section>
 
 
-        <!-- SECTION TENTANG KAMI -->
-<section class="about-section" id="tentang">
+        <!-- 2. TENTANG BEM -->
+        <section class="editorial-about" id="tentang-bem">
 
-    <!-- BAGIAN 1: TENTANG BEM -->
-    <div class="about-container">
+            <!-- Elemen Abstrak Oranye & Kuning -->
+            <div class="abstract-shape shape-top-right" aria-hidden="true"></div>
+            <div class="abstract-shape shape-bottom-left" aria-hidden="true"></div>
 
-        <div class="about-text">
-            <span class="section-label">01 / MENGENAL KAMI</span>
+            <div class="editorial-wrapper">
 
-            <h2>Tentang <span>BEM</span></h2>
+                <!-- BARIS ATAS: PROFIL BEM & LOGO BEM DALAM BINGKAI EDITORIAL -->
+                <div class="editorial-grid">
 
-            <h3>BEM STMM Yogyakarta</h3>
+                    <!-- KOLOM KIRI: TEKS PROFIL BEM -->
+                    <div class="editorial-copy">
+                        <span class="editorial-kicker">01 / PROFILE BEM STMM YK</span>
 
-            <div class="title-line"></div>
+                        <h2 class="editorial-headline">
+                            Tentang <span>BEM STMM Yogyakarta</span>
+                        </h2>
 
-            <p>
-                BEM STMM YK merupakan lembaga kemahasiswaan
-                yang berkedudukan di tingkat Universitas dan
-                berperan sebagai lembaga eksekutif. Dipimpin
-                oleh seorang Presiden dan Wakil Presiden
-                Mahasiswa dan kemudian dibantu oleh
-                Kementerian yang telah dibentuk sesuai
-                keputusan Presiden dan Wakil Presiden
-                Mahasiswa.
-            </p>
+                        <div class="editorial-accent-bar"></div>
 
-            <p>
-                BEM STMM YK Kabinet Aksara Nirmana memiliki
-                9 Kementerian, di antaranya: Sekretaris Kabinet,
-                Bendahara Kabinet, Kementerian Dalam Negeri,
-                Kementerian Luar Negeri, Kementerian PPSDM,
-                Kementerian ADKESMA, Kementerian KOMINFO,
-                Kementerian Sosial &amp; P3, dan Kementerian Kastrat.
-            </p>
+                        <p class="editorial-body">
+                            BEM STMM YK merupakan lembaga kemahasiswaan yang berkedudukan di tingkat Universitas dan berperan sebagai lembaga eksekutif. Dipimpin oleh seorang Presiden dan Wakil Presiden Mahasiswa dan kemudian dibantu oleh Kementerian yang telah dibentuk sesuai keputusan Presiden dan Wakil Presiden Mahasiswa.
+                        </p>
+
+                        <p class="editorial-body">
+                            BEM STMM YK Kabinet Aksara Nirmana memiliki 9 Kementerian, di antaranya: Sekretaris Kabinet, Bendahara Kabinet, Kementerian Dalam Negeri, Kementerian Luar Negeri, Kementerian PPSDM, Kementerian ADKESMA, Kementerian KOMINFO, Kementerian Sosial &amp; P3, dan Kementerian Kastrat.
+                        </p>
+
+                        <!-- KOTAK SLOGAN KABINET -->
+                        <div class="slogan-banner">
+                            <span class="slogan-tag">SLOGAN KABINET</span>
+                            <p class="slogan-text">“Bergerak Nyata, Membangun Bersama”</p>
+                        </div>
+                    </div>
+
+                    <!-- KOLOM KANAN: LOGO BEM DENGAN ELEMEN GRAFIS ORANYE & KUNING -->
+                    <div class="editorial-art-col">
+                        <div class="art-frame-offset">
+                            <div class="bem-logo-showcase">
+                                <div class="deco-circle-yellow" aria-hidden="true"></div>
+                                <div class="deco-blob-orange" aria-hidden="true"></div>
+                                <img src="Assets/logo-bem.png.png" alt="Logo BEM STMM Yogyakarta" class="showcase-logo-img">
+                            </div>
+
+                            <div class="art-caption-tag">
+                                <span>BEM STMM YOGYAKARTA</span>
+                                <strong>Kabinet Aksara Nirmana</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- BARIS BAWAH: KARTU 9 UNSUR / KEMENTERIAN KABINET -->
+                <div class="cabinet-units-block">
+                    <div class="units-header">
+                        <div>
+                            <span class="editorial-kicker">STRUKTUR EKSEKUTIF</span>
+                            <h3>Sembilan Unsur Kabinet Aksara Nirmana</h3>
+                        </div>
+                        <p>Memperkenalkan 9 kementerian yang ada di Kabinet Aksara Nirmana.</p>
+                    </div>
+
+                    <div class="units-card-grid">
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-sekbend.png.png" alt="Logo Sekretaris Kabinet" class="logo-fit-sekben">
+                            </div>
+                            <h4>Sekretaris Kabinet</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-sekbend.png.png" alt="Logo Bendahara Kabinet" class="logo-fit-sekben">
+                            </div>
+                            <h4>Bendahara Kabinet</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-dagri.png.png" alt="Logo Kementerian Dalam Negeri" class="logo-fit-dagri">
+                            </div>
+                            <h4>Kementerian Dalam Negeri</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-lugri.png.png" alt="Logo Kementerian Luar Negeri" class="logo-fit-lugri">
+                            </div>
+                            <h4>Kementerian Luar Negeri</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-ppsdm.png.png" alt="Logo Kementerian PPSDM" class="logo-fit-ppsdm">
+                            </div>
+                            <h4>Kementerian PPSDM</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-adkesma.png.png" alt="Logo Kementerian ADKESMA" class="logo-fit-adkesma">
+                            </div>
+                            <h4>Kementerian ADKESMA</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-kominfo.png.png" alt="Logo Kementerian KOMINFO" class="logo-fit-kominfo">
+                            </div>
+                            <h4>Kementerian KOMINFO</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-sosp3.png.png" alt="Logo Kementerian Sosial & P3" class="logo-fit-sosp3">
+                            </div>
+                            <h4>Kementerian Sosial &amp; P3</h4>
+                        </div>
+                        <div class="unit-card">
+                            <div class="unit-logo-slot">
+                                <img src="Assets/logo-kastrat.png.png" alt="Logo Kementerian Kastrat" class="logo-fit-kastrat">
+                            </div>
+                            <h4>Kementerian Kastrat</h4>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- 3. KABINET AKSARA NIRMANA (FILOSOFI) -->
+        <section class="section cabinet-philosophy" id="kabinet">
+            <div class="cabinet-container">
+
+                <!-- KIRI: LOGO KABINET -->
+                <div class="about-visual cabinet-visual">
+                    <div class="cabinet-logo-frame">
+                        <img src="Assets/logo-kabinet.png.png" alt="Logo Kabinet Aksara Nirmana">
+                    </div>
+                    <h3>AKSARA NIRMANA</h3>
+                    <p>Tulisan Abadi &amp; Nirmana Sesuatu yang Dibentuk</p>
+                </div>
+
+                <!-- KANAN: ARTI DAN FILOSOFI -->
+                <div class="cabinet-text">
+                    <span class="section-label">02 / FILOSOFI KABINET</span>
+
+                    <h2>Aksara <span>Nirmana</span></h2>
+
+                    <div class="title-line"></div>
+
+                    <p>
+                        Diambil dari bahasa Sanskerta kata <strong>"Aksara"</strong> memiliki makna <em>"Tulisan Abadi"</em>, dan <strong>"Nirmana"</strong> bermakna <em>"Ciptaan"</em> atau <em>"Sesuatu yang dibentuk"</em>.
+                    </p>
+
+                    <p>
+                        Secara keseluruhan <strong>"Aksara Nirmana"</strong> diartikan sebagai <strong>"Menciptakan sesuatu yang abadi"</strong>.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+<!-- SECTION KEMENTERIAN & PIMPINAN KABINET (LAYOUT PS5 PRESISI) -->
+<section id="kementerian" class="ps5-showcase-section">
+    <div class="container">
+        <div class="section-header-center">
+            <span class="section-eyebrow">03 / STRUKTUR ORGANISASI</span>
+            <h2 class="section-title">Presiden, Wakil Presiden &amp; Kementerian</h2>
+            <p class="section-subtitle">Pilih logo kementerian di bagian bawah atau klik kartu pengurus untuk melihat profil lengkap.</p>
         </div>
 
-        <div class="about-visual bem-visual">
-            <img src="Assets/logo-bem.png.png" alt="Logo BEM STMM">
-        </div>
+        <!-- LAYAR UTAMA PS5 -->
+        <div class="ps5-stage" id="ps5Stage">
+            <!-- Foto Latar Utama -->
+            <img src="Assets/pres-wapres.jpg.jpg" alt="Foto Kabinet" class="ps5-hero-bg" id="ps5HeroBg">
+            <div class="ps5-hero-overlay"></div>
 
+            <!-- BARIS ATAS: Kiri = Judul Unit | Kanan = Nama - Jabatan (Muncul saat kartu individu diklik) -->
+            <div class="ps5-top-bar">
+                <div class="ps5-top-left">
+                    <span class="ps5-unit-title" id="ps5UnitTitle">PRESIDEN &amp; WAKIL PRESIDEN KABINET AKSARA NIRMANA</span>
+                    <p class="ps5-unit-desc" id="ps5UnitDesc" style="display: none;"></p>
+                </div>
+
+                <div class="ps5-top-right" id="ps5TopRight" style="display: none;">
+                    <span class="ps5-active-identity" id="ps5ActiveIdentity"></span>
+                </div>
+            </div>
+
+            <!-- AREA BAWAH: Deretan Kartu Kotak di Tengah + Bar Logo Kementerian -->
+            <div class="ps5-bottom-area">
+                <!-- Deretan Kartu Kotak (Rata Tengah / Center) -->
+                <div class="ps5-cards-row" id="ps5CardsRow"></div>
+
+                <!-- Kapsul Logo Kementerian Paling Bawah -->
+                <div class="ps5-icon-dock-container">
+                   <div class="ps5-icon-dock" id="ps5IconDock">
+    <button class="ps5-dock-btn active" data-unit="pimpinan" title="Presiden & Wakil Presiden">
+        <span class="dock-symbol">★</span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="sekretaris" title="Sekretaris Kabinet">
+        <span class="dock-logo-crop"><img src="Assets/logo-sekbend.png.png" alt="Sekretaris Kabinet"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="bendahara" title="Bendahara Kabinet">
+        <span class="dock-logo-crop"><img src="Assets/logo-sekbend.png.png" alt="Bendahara Kabinet"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="dagri" title="Kementerian Dalam Negeri">
+        <span class="dock-logo-crop"><img src="Assets/logo-dagri.png.png" alt="Dalam Negeri"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="lugri" title="Kementerian Luar Negeri">
+        <span class="dock-logo-crop"><img src="Assets/logo-lugri.png.png" alt="Luar Negeri"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="ppsdm" title="Kementerian PPSDM">
+        <span class="dock-logo-crop"><img src="Assets/logo-ppsdm.png.png" alt="PPSDM"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="adkesma" title="Kementerian ADKESMA">
+        <span class="dock-logo-crop"><img src="Assets/logo-adkesma.png.png" alt="ADKESMA"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="kominfo" title="Kementerian KOMINFO">
+        <span class="dock-logo-crop"><img src="Assets/logo-kominfo.png.png" alt="KOMINFO"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="sosial&p3" title="Kementerian Sosial & P3">
+        <span class="dock-logo-crop"><img src="Assets/logo-sosp3.png.png" alt="Sosial & P3"></span>
+    </button>
+    <button class="ps5-dock-btn" data-unit="kastrat" title="Kementerian Kajian Strategis">
+        <span class="dock-logo-crop"><img src="Assets/logo-kastrat.png.png" alt="Kajian Strategis"></span>
+    </button>
+</div> 
+                </div>
+            </div>
+        </div>
     </div>
-
-
-    <!-- BAGIAN 2: FILOSOFI KABINET -->
-    <div class="about-container cabinet-container">
-
-        <!-- KIRI: LOGO KABINET -->
-        <div class="about-visual cabinet-visual">
-
-            <img src="Assets/logo-kabinet.png.png"
-                 alt="Logo Kabinet Aksara Nirmana">
-
-            <h3>AKSARA NIRMANA</h3>
-
-            <p>Tulisan Abadi &amp; Nirmana Sesuatu yang Dibentuk</p>
-
-        </div>
-
-        <!-- KANAN: ARTI DAN FILOSOFI -->
-        <div class="cabinet-text">
-
-            <span class="section-label">
-                02 / FILOSOFI KABINET
-            </span>
-
-            <h2>Aksara <span>Nirmana</span></h2>
-
-            <div class="title-line"></div>
-
-            <p>
-                Diambil dari bahasa Sanskerta kata "Aksara"
-                memiliki makna "Tulisan Abadi", dan "Nirmana"
-                bermakna "Ciptaan" atau "Sesuatu yang dibentuk".
-            </p>
-
-            <p>
-                Secara keseluruhan "Aksara Nirmana" diartikan
-                sebagai "Menciptakan sesuatu yang abadi".
-            </p>
-
-        </div>
-
-    </div>
-
 </section>
-
-        <!-- KEMENTERIAN -->
-        <section class="section ministries" id="kementerian">
+<!-- 4. KEMENTERIAN (STRUKTUR ORGANISASI) -->
+        <section class="section ministries" id="daftar-kementerian">
 
             <div class="section-heading">
-                <p class="section-label">STRUKTUR ORGANISASI</p>
+                <p class="section-label">04 / LANGKAH DAN KONTRIBUSI</p>
                 <h2>Kementerian Kami</h2>
-                <p>Berkenalan dengan sembilan kementerian Kabinet Aksara Nirmana.</p>
+                <p>Memperkenalkan 9 kementerian yang ada di Kabinet Aksara Nirmana.</p>
             </div>
 
             <div class="ministry-grid">
 
                 <article class="ministry-card">
-                    <span>01</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-sekbend.png.png" alt="Logo Sekretaris Kabinet" class="logo-fit-sekben">
+                        </div>
+                        <span class="ministry-number">01</span>
+                    </div>
                     <h3>Sekretaris Kabinet</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>02</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-sekbend.png.png" alt="Logo Bendahara Kabinet" class="logo-fit-sekben">
+                        </div>
+                        <span class="ministry-number">02</span>
+                    </div>
                     <h3>Bendahara Kabinet</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>03</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-dagri.png.png" alt="Logo Kementerian Dalam Negeri" class="logo-fit-dagri">
+                        </div>
+                        <span class="ministry-number">03</span>
+                    </div>
                     <h3>Kementerian Dalam Negeri</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>04</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-lugri.png.png" alt="Logo Kementerian Luar Negeri" class="logo-fit-lugri">
+                        </div>
+                        <span class="ministry-number">04</span>
+                    </div>
                     <h3>Kementerian Luar Negeri</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>05</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-ppsdm.png.png" alt="Logo Kementerian PPSDM" class="logo-fit-ppsdm">
+                        </div>
+                        <span class="ministry-number">05</span>
+                    </div>
                     <h3>Kementerian PPSDM</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>06</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-adkesma.png.png" alt="Logo Kementerian ADKESMA" class="logo-fit-adkesma">
+                        </div>
+                        <span class="ministry-number">06</span>
+                    </div>
                     <h3>Kementerian ADKESMA</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>07</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-kominfo.png.png" alt="Logo Kementerian KOMINFO" class="logo-fit-kominfo">
+                        </div>
+                        <span class="ministry-number">07</span>
+                    </div>
                     <h3>Kementerian KOMINFO</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>08</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-sosp3.png.png" alt="Logo Kementerian Sosial & P3" class="logo-fit-sosp3">
+                        </div>
+                        <span class="ministry-number">08</span>
+                    </div>
                     <h3>Kementerian Sosial &amp; P3</h3>
                 </article>
 
                 <article class="ministry-card">
-                    <span>09</span>
+                    <div class="ministry-card-top">
+                        <div class="ministry-logo-box">
+                            <img src="Assets/logo-kastrat.png.png" alt="Logo Kementerian Kastrat" class="logo-fit-kastrat">
+                        </div>
+                        <span class="ministry-number">09</span>
+                    </div>
                     <h3>Kementerian Kastrat</h3>
                 </article>
 
             </div>
 
         </section>
-
-
-        <!-- PROGRAM KERJA -->
+        <!-- 5. PROGRAM KERJA -->
         <section class="section programs" id="program">
 
             <div class="section-heading">
-                <p class="section-label">LANGKAH DAN KONTRIBUSI</p>
+                <p class="section-label">05 / PROGRAM KERJA</p>
                 <h2>Program Kerja</h2>
                 <p>Berbagai program dan kegiatan Kabinet Aksara Nirmana.</p>
             </div>
@@ -235,12 +439,12 @@
         </section>
 
 
-        <!-- GALERI -->
-        <section class="section gallery" id="galeri">
+        <!-- 6. GALERI BEM STMM YK -->
+        <section class="section gallery" id="galeri BEM STMM YK">
 
             <div class="section-heading">
-                <p class="section-label">CERITA DAN PERJALANAN</p>
-                <h2>Galeri BEM</h2>
+                <p class="section-label">06 / CERITA DAN PERJALANAN</p>
+                <h2>Galeri BEM STMM YK</h2>
                 <p>Dokumentasi kegiatan dan perjalanan BEM STMM YK.</p>
             </div>
 
@@ -252,11 +456,11 @@
         </section>
 
 
-        <!-- KONTAK -->
+        <!-- 7. KONTAK KAMI -->
         <section class="section contact" id="kontak">
 
             <div class="section-heading">
-                <p class="section-label">TERHUBUNG DENGAN KAMI</p>
+                <p class="section-label">07 / TERHUBUNG DENGAN KAMI</p>
                 <h2>Kontak Kami</h2>
                 <p>Ikuti informasi dan aktivitas BEM STMM Yogyakarta.</p>
             </div>
@@ -279,6 +483,596 @@
 
     <script src="script.js"></script>
 
+<script>
+const kabinetData = {
+    pimpinan: {
+        groupTitle: "PRESIDEN & WAKIL PRESIDEN KABINET AKSARA NIRMANA",
+        individualTitle: "PRESIDEN & WAKIL PRESIDEN",
+        heroBg: "Assets/pres-wapres.jpg.jpg",
+        hasDescription: false,
+        members: [
+            {
+                name: "Nandito Malik Muhammad",
+                role: "Presiden Mahasiswa",
+                photo: "Assets/presiden,.jpg.jpg",
+                thumbPosition: "translateY(-15px) scale(1.20)",
+                focusClass: "focus-presiden",
+            },
+            {
+                name: "Andika Rizal Pratamawijaya",
+                role: "Wakil Presiden Mahasiswa",
+                photo: "Assets/wapres.jpg.jpg",
+                thumbPosition: "translateY(-15px) scale(1.20)",
+                focusClass: "focus-wapres",
+            }
+        ]
+    },
+    sekretaris: {
+        groupTitle: "SEKRETARIS KABINET",
+        individualTitle: "SEKRETARIS KABINET",
+        heroBg: "Assets/sekre team.jpg.jpg",
+        heroFocusClass: "focus-sekre-team",
+        hasDescription: true,
+        description: "Sekretaris Kabinet bertanggung jawab atas pengolahan administrasi, melakukan pengarsipan dan pengelolaan sekretariat lainnya yang berkaitan dengan BEM STMM Yogyakarta serta bertanggung jawab kepada Presiden Mahasiswa.",
+        members: [
+            {
+                name: "Nafsya Amelia Sari Mutia",
+                role: "Sekretaris Kabinet",
+                photo: "Assets/men sekre.jpg.jpg",
+                thumbPosition: "translateY(-15px) scale(1.20)",
+                bgPosition: "center 18%",
+                focusClass: "focus-nafsya",
+                tags: [
+                    { name: "NAFSYA AMELIA SARI MUTIA", role: "Sekretaris Kabinet", left: "40%", top: "38%" }
+                ]
+            },
+            {
+                name: "Difani Nurhaliza Putri",
+                role: "Staff Ahli Sekretaris",
+                photo: "Assets/staff sekre.jpg.jpg",
+                thumbPosition: "translateY(-15px) scale(1.20)",
+                focusClass: "focus-difani",
+                tags: [
+                    { name: "DIFANI NURHALIZA PUTRI", role: "Staff Ahli Sekretaris", left: "65%", top: "40%" }
+                ]
+            }
+        ]
+    },
+    bendahara: {
+        groupTitle: "BENDAHARA KABINET",
+        individualTitle: "BENDAHARA KABINET",
+        heroBg: "Assets/bendahara team.jpg.jpg",
+        heroFocusClass: "focus-bendahara-team",
+        hasDescription: true,
+        description: "Memiliki tugas mengatur dan menjalankan seluruh administrasi keuangan yang berkaitan dengan BEM STMM YK dan memiliki kewajiban mengarsipkan seluruh bukti pengeluaran keuangan yang berkaitan dengan BEM STMM YK. Dalam menjalankan tugasnya Bendahara Kabinet dibagi menjadi 2 (dua) yaitu Bendahara Kabinet dan Staff Bendahara Kabinet.",
+        members: [
+            {
+                name: "Contardo Ferrini Junior",
+                role: "Bendahara Kabinet",
+                photo: "Assets/men bendahara.jpg.jpg",
+                thumbPosition: "scale(1.53) translateY(16%)",
+                focusClass: "focus-contardo",
+                tags: [
+                 { name: "CONTARDO FERRINI JUNIOR", role: "Bendahara Kabinet", left: "75%", top: "45%" }
+             ]
+         },
+            {
+                name: "Staff Bendahara",
+                role: "Staff Ahli & Staff Bendahara",
+                photo: "Assets/staff bendahara.jpg.jpg",
+                focusClass: "focus-staff-bendahara",
+                tags: [
+                    { name: "AHMAD FARIED MUSYAFA'", role: "Staff Ahli Bendahara", left: "18%", top: "56%" },
+                    { name: "ZAKIA JAYA TRIANA", role: "Staff Bendahara", left: "89%", top: "46%" },
+                ]
+            }
+        ]
+    },
+    dagri: {
+        groupTitle: "KEMENTERIAN DALAM NEGERI",
+        individualTitle: "KEMENTERIAN DALAM NEGERI",
+        heroBg: "Assets/dagri.jpg.jpg",
+        heroFocusClass: "focus-dagri",
+        hasDescription: true,
+        description: "Kementerian Dalam Negeri melaksanakan tugasnya yaitu sebagai Penanggung Jawab atas Inventaris dan manajemen organisasi yang di dalamnya menjaga kualitas dan keaktifan setiap anggota, dipimpin oleh seorang Menteri Dalam Negeri.",
+        members: [
+            {
+                name: "Inti Kemendagri",
+                role: "Menteri & Wakil Menteri",
+                photo: "Assets/inti dagri.jpg.jpg",
+                thumbPosition: "scale(1.10) translateY(-20%)",
+                focusClass: "focus-inti-dagri",
+                tags: [
+                    { name: "QIBTY FATIHA ZINDAH", role: "Menteri Kemendagri", left: "16%", top: "55%" },
+                    { name: "NOVA FATIMAH AZ-ZAHRA", role: "Wakil Menteri Kemendagri", left: "85%", top: "43%" },
+                 ]
+         },
+            {
+                name: "Staff Ahli Kemendagri",
+                role: "Staff Ahli Kemendagri",
+                photo: "Assets/staff dagri.jpg.jpg",
+                thumbPosition: "scale(1.15) translateY(0%)",
+                bgTransform: "scale(1.24) rotate(-8deg) translateY(4%)",
+                focusClass: "focus-staff-dagri",
+                tags: [
+                    { name: "RIZKY ZUCHRI R", role: "Staff Ahli Kemendagri", left: "60%", top: "60%" },
+                    { name: "M. ARYA ABDILLAH", role: "Staff Ahli Kemendagri", left: "80%", top: "38%" },
+                    { name: "YASMIN AGISTA SUKMA A", role: "Staff Ahli Kemendagri", left: "42%", top: "38%" },
+                ]
+            }
+        ]
+    },
+    lugri: {
+         groupTitle: "KEMENTERIAN LUAR NEGERI",
+         individualTitle: "KEMENTERIAN LUAR NEGERI",
+         heroBg: "Assets/lugri.jpg.jpg",
+         heroFocusClass: "focus-lugri",
+         hasDescription: true,
+         description: "Kementerian Luar Negeri (KEMENLU) adalah kementerian yang bertugas sebagai mediator, konsolidator dan komunikator serta menjalin relasi dengan Lembaga/Organisasi eksternal skala regional maupun nasional.",
+         members: [
+             {
+                 name: "Inti Kemenlu",
+                 role: "Menteri & Wakil Menteri Kemenlu",
+                 photo: "Assets/inti lugri.jpg.jpg",
+                 thumbPosition: "translateY(-12px) scale(1.20)",
+                 bgPosition: "center 100%",
+                 tags: [
+                     { name: "RAFA ZIA ZAVEIRA R", role: "Menteri Kemenlu", left: "80%", top: "40%" },
+                     { name: "AGAL FAISA ALY", role: "Wakil Menteri Kemenlu", left: "21%", top: "46%" }
+                 ]
+         },
+            {
+                 name: "Staff Ahli Kemenlu",
+                 role: "Staff Ahli Kemenlu",
+                 photo: "Assets/staff lugri.jpg.jpg",
+                 thumbPosition: "translateY(-12px) scale(1.20)",
+                 tags: [
+                     { name: "VENESSA SHAKIRA H", role: "Staff Ahli Kemenlu", left: "18%", top: "55%" },
+                     { name: "JELITA SALSABILA S", role: "Staff Ahli Kemenlu", left: "65%", top: "28%" },
+                     { name: "NATHAYA PUTRI R.Y", role: "Staff Ahli Kemenlu", left: "78%", top: "48%" }
+                 ]
+            }
+        ]
+    },
+    ppsdm: {
+        groupTitle: "KEMENTERIAN PPSDM",
+        individualTitle: "KEMENTERIAN PPSDM",
+        bgPosition: "center 100%",
+        heroBg: "Assets/ppsdm.jpg.jpg",
+        heroFocusClass: "focus-ppsdm",
+        hasDescription: true,
+        description: "Kementerian Pengembangan dan Pemberdayaan Sumber Daya Mahasiswa (PPSDM) merupakan salah satu kementerian dalam BEM STMM Yogyakarta yang berperan sebagai penghubung antara BEM dengan Organisasi Mahasiswa (ORMAWA), khususnya Himpunan Mahasiswa (HIMA) dan Unit Kegiatan Mahasiswa (UKM). PPSDM menjadi wadah koordinasi, pendampingan, serta pengembangan potensi mahasiswa dan organisasi agar dapat berjalan secara kolaboratif, komunikatif, dan berkelanjutan.",
+        members: [
+            {
+                name: "Inti PPSDM",
+                role: "Menteri & Wakil Menteri PPSDM",
+                photo: "Assets/inti ppsdm.jpg.jpg",
+                thumbPosition: "translateY(-20px) scale(1.25)",
+                tags: [
+                    { name: "KEYLA OWENA", role: "Menteri PPSDM", left: "77%", top: "38%" },
+                    { name: "ANSELMUS BAGAS ARIO D", role: "Wakil Menteri PPSDM", left: "25%", top: "50%" }
+                ]
+            },
+            {
+                name: "Staff Ahli PPSDM",
+                role: "Staff Ahli PPSDM",
+                photo: "Assets/staff ppsdm.jpg.jpg",
+                thumbPosition: "translateY(-20px) scale(1.25)",
+                tags: [
+                    { name: "NIRO ZHAFRAN EVAN P", role: "Staff Ahli PPSDM", left: "25%", top: "48%" },
+                    { name: "SITI SALMA MARTHATILA", role: "Staff Ahli PPSDM", left: "49%", top: "58%" },
+                    { name: "HAFIZH RAHMASETYA W.W", role: "Staff Ahli PPSDM", left: "78%", top: "48%" }
+                ]
+            }
+        ]
+    },
+    adkesma: {
+        groupTitle: "KEMENTERIAN ADKESMA",
+        individualTitle: "KEMENTERIAN ADKESMA",
+        heroBg: "Assets/adkesma.jpg.jpg",
+        heroFocusClass: "focus-adkesma",
+        hasDescription: true,
+        description: "Kementerian Advokasi dan Kesejahteraan Mahasiswa yaitu kementerian yang dapat membantu menangani berbagai hal internal STMM, baik dalam bidang akademik maupun non-akademik serta membantu berbagai permasalahan yang ada dalam lingkup kampus STMM Yogyakarta.",
+        members: [
+            {
+                name: "Inti Adkesma",
+                role: "Menteri & Wakil Menteri Adkesma",
+                photo: "Assets/inti adkesma.jpg.jpg",
+                thumbPosition: "translateY(-20px) scale(1.25)",
+                tags: [
+                    { name: "ALYA RIHADATUL NAJLA", role: "Menteri Adkesma", left: "25%", top: "55%" },
+                    { name: "M. ARVA RADITYA NURADIKA", role: "Wakil Menteri Adkesma", left: "78%", top: "50%" }
+                ]
+            },
+            {
+                name: "Staff Ahli Adkesma",
+                role: "Staff Ahli Adkesma",
+                photo: "Assets/staff adkesma.jpg.jpg",
+                thumbPosition: "translateY(-30px) scale(1.30)",
+                tags: [
+                    { name: "FADLI HARSTIANTO", role: "Staff Adkesma", left: "26%", top: "40%" },
+                    { name: "SILMY NAILUFAR SALAM", role: "Staff Adkesma", left: "50%", top: "45%", },
+                    { name: "ASWENDI BANGUN", role: "Staff Ahli Adkesma", left: "80%", top: "45%", }
+                ]
+            }
+        ]
+    },
+    kominfo: {
+        groupTitle: "KEMENTERIAN KOMINFO",
+        individualTitle: "KEMENTERIAN KOMINFO",
+        heroBg: "Assets/kominfo.jpg.jpg",
+        heroFocusClass: "focus-kominfo",
+        hasDescription: true,
+        description: "Kementerian Komunikasi dan Informatika merupakan kementerian dalam Badan Eksekutif Mahasiswa (BEM) yang bertugas mengoptimalkan penggunaan media visual untuk membangun citra positif dan mengelola berbagai jenis informasi. Kementerian ini berfungsi sebagai pusat pengelolaan informasi yang efektif dan strategis, serta bertanggung jawab dalam menciptakan dan memelihara branding yang baik melalui berbagai platform media.",
+        members: [
+            {
+                name: "Inti Kominfo",
+                role: "Menteri & Wakil Menteri Kominfo",
+                photo: "Assets/inti kominfo.jpg.jpg",
+                thumbPosition: "scale(1.12) rotate(12deg) translateY(-4%)",
+                tags: [
+                    { name: "TANGGUH BRILLIANT AR", role: "Wakil Menteri Kominfo", left: "44%", top: "35%" },
+                    { name: "NAILA SHAFI'A INDRASWARI P", role: "Menteri Kominfo", left: "63%", top: "58%" }
+                ]
+            },
+            {
+                name: "Staff Ahli Kominfo",
+                role: "Staff Ahli Kominfo",
+                photo: "Assets/staff kominfo 1.jpg.jpg",
+                thumbPosition: "scale(1.22) rotate(2deg) translateY(-6%)",
+                tags: [
+                    { name: "FAREL ATHILA GHUFRON", role: "Staff Ahli Kominfo", left: "25%", top: "63%" },
+                    { name: "YUDA DIRGA A", role: "Staff Ahli Kominfo", left: "31%", top: "28%" },
+                    { name: "M. ZAKY KHOLFUN R", role: "Staff Ahli Kominfo", left: "44%", top: "58%" },
+                    { name: "M. AMRU AL AKBAR", role: "Staff Ahli Kominfo", left: "70%", top: "56%" }
+                ]
+            },
+            {
+                name: "Staff Kominfo",
+                role: "Staff Kominfo",
+                photo: "Assets/staff kominfo 2.jpg.jpg",
+                bgPosition: "10% center",
+                tags: [
+                    { name: "ALFI KAWAKIB", role: "Staff Kominfo", left: "24%", top: "48%" },
+                    { name: "BIMO FAJAR PAMBUDI", role: "Staff Ahli Kominfo", left: "41%", top: "53%" },
+                    { name: "M. ZEVA MAULANA", role: "Staff Kominfo", left: "60%", top: "46%" },
+                    { name: "M. AKBAR RIZKY P", role: "Staff Kominfo", left: "80%", top: "48%" }
+                ]
+            }
+        ]
+    },
+    "sosial&p3": {
+        groupTitle: "KEMENTERIAN SOSIAL & P3",
+        individualTitle: "KEMENTERIAN SOSIAL & P3",
+        heroBg: "Assets/sosp3.jpg.jpg",
+        heroFocusClass: "focus-sosial&p3",
+        hasDescription: true,
+        description: "Kementerian Sosial dan P3 (Pemberdayaan Perlindungan Perempuan) merupakan kementerian yang bertugas menyelenggarakan, mewadahi, meningkatkan kepekaan dan kepedulian terhadap bidang sosial dan kemasyarakatan serta meningkatkan kapasitas diri kaum perempuan di lingkup Sekolah Tinggi Multi Media Yogyakarta.",
+        members: [
+            {
+                name: "Inti Sosial & P3",
+                role: "Menteri & Wakil Menteri",
+                photo: "Assets/inti sosp3.jpg.jpg",
+                thumbPosition: "scale(1.36) translateY(-14%)",
+                bgPosition: "center 28%",
+                tags: [
+                    { name: "M. FACHRIEL AZMI ALFARISI", role: "Menteri Sosial & P3", left: "26%", top: "44%" },
+                    { name: "AZKIA AMIRA PUTRI", role: "Wakil Menteri Sosial & P3", left: "75%", top: "48%" }
+                ]
+            },
+            {
+                name: "Staff Ahli Sosial & P3",
+                role: "Staff Ahli",
+                photo: "Assets/staff sosp3.jpg.jpg",
+                thumbPosition: "translateY(-35px) scale(1.35)",
+                bgPosition: "center 28%",
+                tags: [
+                    { name: "NASYWA FATINNAH Q", role: "Staff Ahli Sosial & P3", left: "26%", top: "45%" },
+                    { name: "ANDINI NINDYASARI S", role: "Staff Ahli Sosial & P3", left: "50%", top: "48%" },
+                    { name: "NOVITA DEA KARTIKA P", role: "Staff Ahli Sosial & P3", left: "78%", top: "45%" }
+                ]
+            }
+        ]
+    },
+    kastrat: {
+        groupTitle: "KEMENTERIAN KASTRAT",
+        individualTitle: "KEMENTERIAN KASTRAT",
+        heroBg: "Assets/kastrat.jpg.jpg",
+        heroFocusClass: "focus-kastrat",
+        hasDescription: true,
+        description: "Kementerian Kajian dan Aksi Strategis berperan mengatasi isu sosial politik serta membuat kajian di tingkat kampus, regional, maupun nasional, serta mengembangkan dialektika yang intelektual di lingkungan kampus guna meningkatkan pergerakan mahasiswa yang berbasis ilmiah.",
+        members: [
+            {
+                name: "Inti Kastrat",
+                role: "Menteri & Wakil Menteri",
+                photo: "Assets/inti kastrat.jpg.jpg",
+                thumbPosition: "translateY(-25px) scale(1.30)",
+                bgPosition: "center 35%",
+                tags: [
+                    { name: "TEGARAYAMA NUR LAZULI", role: "Menteri Kastrat", left: "60%", top: "42%" },
+                    { name: "ADITYA RIFKY SULISTIYANTO", role: "Wakil Menteri Kastrat", left: "25%", top: "68%" }
+                ]
+            },
+            {
+                name: "Staff Ahli Kastrat",
+                role: "Staff Ahli",
+                photo: "Assets/staff kastrat.jpg.jpg",
+                thumbPosition: "scale(1.25) translateY(-14%)",
+                bgPosition: "center 70%",
+                tags: [
+                    { name: "HAFIDZ AL FARIZI NURWIDEV", role: "Staff Ahli Kastrat", left: "26%", top: "69%" },
+                    { name: "YUSUF ZUHDI ALBANA", role: "Staff Ahli Kastrat", left: "48%", top: "35%" },
+                    { name: "FARIS SHAFWAN ABDILLAH", role: "Staff Ahli Kastrat", left: "76%", top: "50%" }
+                ]
+            }
+        ]
+    }
+};
 
-</body>
-</html>
+const heroBgEl = document.getElementById("ps5HeroBg");
+const unitTitleEl = document.getElementById("ps5UnitTitle");
+const unitDescEl = document.getElementById("ps5UnitDesc");
+const topRightEl = document.getElementById("ps5TopRight");
+const activeIdentityEl = document.getElementById("ps5ActiveIdentity");
+const cardsRowEl = document.getElementById("ps5CardsRow");
+const dockBtns = document.querySelectorAll(".ps5-dock-btn");
+
+const allFocusClasses = [
+    "focus-pimpinan", "focus-pres", "focus-wapres",
+    "focus-sekre-team", "focus-nafsya", "focus-difani",
+    "focus-bendahara-team", "focus-contardo", "focus-staff-bendahara"
+];
+
+function setGroupState(data) {
+    const oldTags = document.getElementById("ps5IgTagsLayer");
+    if (oldTags) oldTags.remove();
+    heroBgEl.classList.remove(...allFocusClasses);
+    if (data.heroFocusClass) {
+        heroBgEl.classList.add(data.heroFocusClass);
+    } else if (data.heroBg.includes("pres-wapres")) {
+        heroBgEl.classList.add("focus-pimpinan");
+    }
+    heroBgEl.src = data.heroBg;
+    const oldBlurBg = document.getElementById("ps5LandscapeBlurBg");
+    if (oldBlurBg) oldBlurBg.remove();
+    heroBgEl.style.removeProperty("object-fit");
+    heroBgEl.style.removeProperty("background");
+    heroBgEl.style.removeProperty("z-index");
+    heroBgEl.style.removeProperty("transform");
+    unitTitleEl.textContent = data.groupTitle;
+    topRightEl.style.display = "none";
+    activeIdentityEl.textContent = "";
+}
+
+function renderUnit(unitKey) {
+    const data = kabinetData[unitKey];
+    if (!data) {
+        unitTitleEl.textContent = "KEMENTERIAN";
+        unitDescEl.style.display = "none";
+        topRightEl.style.display = "none";
+        cardsRowEl.innerHTML = "";    
+        return;
+    }
+
+    if (data.hasDescription && data.description) {
+        const isVerticalLeft = ["sekretaris", "bendahara", "dagri", "lugri", "ppsdm", "adkesma", "kominfo", "sosial&p3", "kastrat"].includes(unitKey);
+        if (isVerticalLeft) {
+            cardsRowEl.classList.add("is-pimpinan");
+            cardsRowEl.classList.toggle("has-three-cards", data.members && data.members.length >= 3);
+            cardsRowEl.style.transform = "none";
+        } else {
+            cardsRowEl.classList.remove("is-pimpinan", "has-three-cards");
+        }
+        heroBgEl.parentElement.appendChild(unitDescEl);
+        unitDescEl.style.display = "block";
+        unitDescEl.textContent = data.description;
+        const isLongDesc = data.description.length > 210;
+        if (!isVerticalLeft) {
+            cardsRowEl.style.transform = unitKey === "bendahara" ? "translateY(-78px)" : "translateY(-42px)";
+            cardsRowEl.style.transform = unitKey === "ppsdm" ? "translateY(-78px)" : "translateY(-42px)";
+            cardsRowEl.style.transform = unitKey === "adkesma" ? "translateY(-68px)" : "translateY(-42px)";
+            cardsRowEl.style.transform = "translateY(85px)";
+            cardsRowEl.style.transform = "translateY(-54px) scale(0.94)";
+            cardsRowEl.style.transform = "translateY(-40px) scale(0.94)";
+        }
+        Object.assign(unitDescEl.style, {
+            position: "absolute",
+            left: "50%",
+            bottom: "96px",
+            transform: "translateX(-50%)",
+            width: "min(650px, 84%)",
+            textAlign: "center",
+            background: "transparent",
+            backgroundColor: "transparent",
+            backdropFilter: "none",
+            webkitBackdropFilter: "none",
+            border: "none",
+            boxShadow: "none",
+            padding: "0",
+            margin: "0",
+            fontSize: "0.82rem",
+            fontWeight: "500",
+            letterSpacing: "-0.01em",
+            lineHeight: "1.2",
+            color: "#FFF8E7",
+            textShadow: "0 2px 5px rgba(0, 0, 0, 0.95), 0 0 12px rgba(0, 0, 0, 0.9)",
+            zIndex: "6",
+            pointerEvents: "none"
+        });
+    } else {
+        unitDescEl.style.display = "none";
+        if (unitKey === "pimpinan") {
+            cardsRowEl.classList.add("is-pimpinan");
+            cardsRowEl.style.transform = "none";
+        } else {
+            cardsRowEl.classList.remove("is-pimpinan");
+            cardsRowEl.style.transform = "translateY(10px)";
+        }
+    }
+
+    setGroupState(data);
+    if (unitKey === "ppsdm") {
+        heroBgEl.style.setProperty("object-fit", "cover", "important");
+        heroBgEl.style.setProperty("object-position", "center 68%", "important");
+        heroBgEl.style.setProperty("transform", "none", "important");
+    } else if (unitKey === "adkesma") {
+        heroBgEl.style.setProperty("object-fit", "cover", "important");
+        heroBgEl.style.setProperty("object-position", "center 56%", "important");
+        heroBgEl.style.setProperty("transform", "none", "important");
+    } else if (unitKey === "kominfo") {
+        heroBgEl.style.setProperty("object-fit", "cover", "important");
+        heroBgEl.style.setProperty("object-position", "center 36%", "important");
+        heroBgEl.style.setProperty("transform", "scale(1.32) rotate(14deg)", "important");   
+    } else if (unitKey === "sosial&p3") {
+        heroBgEl.style.setProperty("object-fit", "cover", "important");
+        heroBgEl.style.setProperty("object-position", "center 82%", "important");
+        heroBgEl.style.setProperty("transform", "none", "important");  
+    } else if (unitKey === "kastrat") {
+        heroBgEl.style.setProperty("object-fit", "cover", "important");
+        heroBgEl.style.setProperty("object-position", "center 51%", "important");
+        heroBgEl.style.setProperty("transform", "none", "important");       
+    }
+    cardsRowEl.innerHTML = "";
+
+    data.members.forEach((member) => {
+            const card = document.createElement("button");
+            card.type = "button";
+            card.className = "ps5-card";
+            card.innerHTML = `
+                <img src="${member.photo}" alt="${member.name}">
+                <div class="ps5-card-overlay">
+                    <span class="ps5-card-name">${member.name}</span>
+                </div>
+            `;
+            if (member.thumbPosition) card.querySelector("img").style.setProperty("transform", member.thumbPosition, "important");
+            card.addEventListener("click", () => {
+                cardsRowEl.classList.remove("cards-on-right");
+                cardsRowEl.style.removeProperty("left");
+                cardsRowEl.style.removeProperty("right");
+                cardsRowEl.style.removeProperty("width");
+                cardsRowEl.style.removeProperty("bottom");
+                cardsRowEl.style.removeProperty("transform");
+                const isAlreadyActive = card.classList.contains("is-active");
+                document.querySelectorAll(".ps5-card").forEach(c => c.classList.remove("active"));
+
+                if (isAlreadyActive) {
+                    setGroupState(data);
+                } else {
+                    card.classList.add("active");
+                    heroBgEl.classList.remove(...allFocusClasses);
+                    if (member.focusClass) {
+                        heroBgEl.classList.add(member.focusClass);
+                    }
+                    heroBgEl.src = member.photo;
+                    const oldBlurBg = document.getElementById("ps5LandscapeBlurBg");
+                    if (oldBlurBg) oldBlurBg.remove();
+
+                    if (member.photo && member.photo.includes("staff dagri")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 92%", "important");
+                        heroBgEl.style.setProperty("transform", "rotate(34deg) scale(1.32) translateY(-2%)", "important");
+                    } else if (member.photo && member.photo.includes("inti lugri")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 35%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");
+                    } else if (member.photo && member.photo.includes("staff lugri")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 50%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");  
+                    } else if (member.photo && member.photo.includes("inti ppsdm")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 53%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");
+                    } else if (member.photo && member.photo.includes("staff ppsdm")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 40%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");
+                    } else if (member.photo && member.photo.includes("inti adkesma")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 50%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");
+                    } else if (member.photo && member.photo.includes("staff adkesma")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 58%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");
+                    } else if (member.photo && member.photo.includes("inti kominfo")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 28%", "important");
+                        heroBgEl.style.setProperty("transform", "scale(1.25) rotate(-9deg)", "important");
+                    } else if (member.photo && member.photo.includes("staff kominfo 1")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 44%", "important");
+                        heroBgEl.style.setProperty("transform", "scale(1.28) rotate(-12deg)", "important");
+                    } else if (member.photo && member.photo.includes("staff kominfo 2")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "50% 42%", "important");
+                        heroBgEl.style.setProperty("transform", "scale(1) rotate(0deg)", "important");
+                    } else if (member.photo && member.photo.includes("inti sosp3")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 55%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");
+                    } else if (member.photo && member.photo.includes("staff sosp3")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 58%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");   
+                    } else if (member.photo && member.photo.includes("inti kastrat")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 45%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");
+                    } else if (member.photo && member.photo.includes("staff kastrat")) {
+                        heroBgEl.style.setProperty("object-fit", "cover", "important");
+                        heroBgEl.style.setProperty("object-position", "center 48%", "important");
+                        heroBgEl.style.setProperty("transform", "none", "important");     
+                    }   
+
+                    }
+
+                    unitTitleEl.textContent = data.individualTitle;
+                    activeIdentityEl.textContent = `${member.name} — ${member.role}`;
+                    topRightEl.style.display = "inline-flex";
+                    const oldTags = document.getElementById("ps5IgTagsLayer");
+                    if (oldTags) oldTags.remove();
+                    if (member.tags && member.tags.length > 0) {
+                        topRightEl.style.display = "none";
+                        const tagsLayer = document.createElement("div");
+                        tagsLayer.id = "ps5IgTagsLayer";
+                        Object.assign(tagsLayer.style, {
+                            position: "absolute",
+                            inset: "0",
+                            pointerEvents: "none",
+                            zIndex: "6"
+                        });
+                        member.tags.forEach(t => {
+                            const tagBox = document.createElement("div");
+                            Object.assign(tagBox.style, {
+                                position: "absolute",
+                                left: t.left,
+                                top: t.top,
+                                transform: "translate(-50%, -50%)",
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "2px"
+                            });
+                            tagBox.innerHTML = `
+                                <span style="color:#FFFFFF;font-weight:800;font-size:0.88rem;letter-spacing:0.02em;text-shadow:0 2px 6px rgba(0,0,0,0.95);white-space:nowrap;">${t.name}</span>
+                                <span style="background:rgba(196,158,36,0.92);color:#FFFDF5;font-weight:600;font-size:0.72rem;padding:2px 8px;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,0.45);white-space:nowrap;">${t.role}</span>
+                            `;
+                            tagsLayer.appendChild(tagBox);
+                        });
+                        heroBgEl.parentElement.appendChild(tagsLayer);
+                    }
+                });
+            cardsRowEl.appendChild(card);
+        });  
+        }
+dockBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+        dockBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderUnit(btn.dataset.unit);
+    });
+});
+
+renderUnit("pimpinan");
+</script> 
